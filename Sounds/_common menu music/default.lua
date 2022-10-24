@@ -1,5 +1,5 @@
 local songs = {
-	Hearts = "in_two",
+	Hearts = "Express 0805",
 	Arrows = "halcyon farms",
 	Bears  = "vrtuous faults",
 	Ducks  = "Xuxa fami VRC6",
