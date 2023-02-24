@@ -2,7 +2,9 @@
 
 This is the modified version of Simply Love that runs at CHQ. This branch will be rebased whenever Simply Love is upgraded, so that modifications are easily found at the top of the commit list.
 
-Normal readme below.
+As we have switched to ITGMania this is running off Simply Love's [`itgmania`](https://github.com/Simply-Love/Simply-Love-SM5/tree/itgmania) branch.
+
+Normal readme below:
 
 # Simply Love (ITGmania)
 
