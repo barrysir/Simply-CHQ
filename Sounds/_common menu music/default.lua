@@ -54,4 +54,9 @@ if minuteOfDay>=12*60+9*60 then
 	file = "cruel_angels_thesis"
 end
 
+-- Monthly rotating music: September
+if MonthOfYear()==8 then
+	file = "souzou"
+end
+
 return THEME:GetPathS("", "_common menu music/" .. file)
