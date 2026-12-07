@@ -24,7 +24,8 @@ return Def.ActorFrame {
 		SetCommand=function(self, params)
 			if params.Song then
 				local song = params.Song
-				local offset = round(SONGMAN:GetGroup(song):GetSyncOffset(), 3)
+				-- local offset = round(SONGMAN:GetGroup(song):GetSyncOffset(), 3)
+                local offset = -0.009  -- disable the red highlight for NULL synced songs, looks weird at a public cab
 				if offset == -0.009 then
 					self:diffuserightedge(DarkUI() and {1, 1, 1, 0.5} or {10 / 255, 20 / 255, 27 / 255, 1})
 				else
